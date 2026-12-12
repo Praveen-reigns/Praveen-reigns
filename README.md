@@ -14,8 +14,9 @@
 ---
 
 ## 🔍 About Me
-
-I am a fresher VLSI Design Verification engineer currently undergoing hands-on DV training at **VLSIGURU, Bengaluru**. My focus is on writing robust, reusable verification environments using **SystemVerilog** and **UVM** to verify RTL designs. I am actively looking for **DV internship and full-time opportunities**.
+I am a 2025 B.Tech graduate in Electronics and Communication Engineering with Design Verification training completed at **VLSIGURU, Bengaluru**.
+I have hands-on experience in RTL design and functional verification using **Verilog, SystemVerilog and UVM**, with training projects covering AXI4, Asynchronous FIFO, Memory Controller and Interrupt Controller.
+I am actively seeking entry-level opportunities in **RTL Design and Design Verification**.
 
 ---
 
@@ -55,7 +56,7 @@ I am a fresher VLSI Design Verification engineer currently undergoing hands-on D
 
 - **B.Tech** — Siddhartha Institute of Engineering and Technology, Ibrahimpatnam
 - **CGPA** - 7.05/10
-- **DV Training** — VLSIGURU, Bengaluru *(Sept 2025 – Present)*
+- **DV Training** — VLSIGURU, Bengaluru *(Sept 2025 – July 2026)*
   - Hands-on UVM testbench development
   - Protocol verification (AXI)
   - RTL design & verification flows
