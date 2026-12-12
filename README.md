@@ -3,7 +3,7 @@
 <p align="center">
   <b>Aspiring Design Verification (DV) Engineer | VLSI Enthusiast</b><br/>
   B.Tech @ Siddhartha Institute of Engineering and Technology<br/>
-  DV Training @ <b>VLSIGURU, Bengaluru</b> (Sept 2025 – Present)
+  DV Training @ <b>VLSIGURU, Bengaluru</b> (Sept 2025 – July 2026)
 </p>
 
 <p align="center">
