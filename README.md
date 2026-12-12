@@ -47,7 +47,7 @@ I am a fresher VLSI Design Verification engineer currently undergoing hands-on D
 | [Memory Controller Verification](https://github.com/Praveen-reigns/memory-controller-dv) | UVM-based verification of a memory controller with full read/write/reset coverage | SV, UVM |
 | [Asynchronous FIFO Verification](https://github.com/Praveen-reigns/async-fifo-dv) | Verified async FIFO across clock domain crossing scenarios with SVA & coverage | SV, UVM |
 | [Interrupt Controller Verification](https://github.com/Praveen-reigns/interrupt-controller-dv) | Functional verification of an interrupt controller with priority & masking tests | SV, UVM |
-| [AXI4-Lite Protocol Verification](https://github.com/Praveen-reigns/axi4-lite-dv) | Feature validation of AXI4-Lite — read/write channels, handshaking, error responses | SV, UVM |
+| [AXI4 Features Validation](https://github.com/Praveen-reigns/AXI4-Features-Vlaidation) | Verification of AXI4 read/write transactions, burst transfers, handshaking and protocol assertions | SV, UVM, SVA |
 
 ---
 
